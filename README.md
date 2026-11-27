@@ -3,6 +3,8 @@
 
 SponsorOS is a local-first growth command center for a fictional CampusFest. Its north-star metric is cash actually received before the festival. It deliberately separates historical confirmed sponsorship value, simulated payment records and forecast cash. The deck contains exactly three slides, as requested.
 
+### Working Link of Web Application
+https://marvelous-tiramisu-632328.netlify.app
 ## 1. Quick start and deployment
 
 **No API key / fastest demo:** extract this ZIP and open `index.html` in Chrome, Edge or Firefox. The file contains the original source records and all application code; no framework, package manager or internet connection is required. If local file access/storage is restricted, run the server below. The default Offline data analyst is a deterministic natural-language query engine, not a generative model. It computes answers from the current app state rather than returning fixed numerical responses.
